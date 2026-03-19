@@ -1,6 +1,6 @@
 
 package com.mycompany.fruver;
-//clon
+//clon fruver
 public class Cliente {
     private String nombre;
     
